@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="CAMPUS LOOP Review 2 plan: customer task, user stories, team responsibilities, and testing.">
+  <meta name="description" content="CAMPUS LOOP Review 2 project plan.">
   <title>Plan | CAMPUS LOOP</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -17,129 +17,533 @@
       <a href="https://github.com/mfnu906-ship-it/is117-group-business/blob/main/team-and-peer-review.md">Team record</a>
     </nav>
   </header>
+
   <main class="article">
     <p class="eyebrow">IS117 · GROUP BUSINESS · REVIEW 2</p>
     <h1>Plan before we build.</h1>
-    <p class="lede">This plan explains the customer task, two possible ways to complete it, planned website features, team responsibilities, and how we will test the experience.</p>
-    <p class="status-note"><strong>Planning status:</strong> This is a proposal, not a report of completed coding or testing. CAMPUS LOOP product specifications and the outside-classmate usability check still need to be confirmed.</p>
+
+    <p>Muniba Sarwar and Ghazia Javed | IS117-007 | Fall 2026</p>
+    <p>Updated December 7, 2026.</p>
+
+    <p class="lede">
+      Our plan defines the customer experience, website structure,
+      design decisions, team responsibilities, and planned checks
+      for CAMPUS LOOP.
+    </p>
+
+    <p class="status-note">
+      <strong>Status:</strong> Both planning contributions are documented.
+      The page has been consolidated following Muniba's feedback.
+      Reviewer confirmation and outside-classmate feedback are pending.
+      Implementation and usability testing are planned for the Build stage.
+    </p>
+
+    <p>
+      <a href="https://github.com/mfnu906-ship-it/is117-group-business">GitHub repository</a> |
+      <a href="index.html">Live website</a> |
+      <a href="research.html">Shared research</a> |
+      <a href="https://github.com/mfnu906-ship-it/is117-group-business/issues/3">Peer feedback</a>
+    </p>
 
     <section>
       <h2>01 / Customer, goal, and finished result</h2>
-      <p><strong>Customer:</strong> A college student who commutes to campus and usually carries a laptop, notebooks, a charger, and a water bottle. This is based on our commuter-student persona hypothesis; it has not yet been validated through interviews.</p>
-      <p><strong>Customer goal:</strong> Decide whether the proposed CAMPUS LOOP backpack could meet the student's everyday campus needs.</p>
-      <p><strong>Finished result:</strong> The customer can see the backpack's capacity, dimensions, laptop compatibility, and storage features, plus a checklist summary of the items they carry. Confirmed details must be separated from unknown information.</p>
+
+      <p><strong>Customer:</strong> A college commuter who carries
+      a laptop, notebooks, a charger, and a water bottle.
+      This persona is a research-based hypothesis, not a validated interview result.</p>
+
+      <p><strong>Goal:</strong> Determine whether the proposed
+      CAMPUS LOOP backpack could meet everyday campus needs.</p>
+
+      <p><strong>Finished result:</strong> The customer can review
+      capacity, dimensions, laptop compatibility, and storage features,
+      or generate a checklist summary of their everyday essentials.
+      Unknown product specifications will be clearly identified.</p>
     </section>
 
     <section>
-      <h2>02 / Two ways to complete the same task</h2>
+      <h2>02 / Two customer task paths</h2>
+
       <div class="two-col">
         <article class="mini-card">
-          <span class="tag">Path A · Browse details</span>
-          <h3>Read the product information</h3>
-          <p>The customer opens the product-details section and reads capacity, dimensions, laptop fit, and pocket information.</p>
-          <p><strong>Tools:</strong> HTML for product information and links; CSS for a readable layout. JavaScript is not required.</p>
-          <p><strong>Result:</strong> The customer compares published product facts with the items they need to carry.</p>
+          <span class="tag">Path A</span>
+          <h3>Browse product details</h3>
+          <p>Home → Product Details → Review specifications.</p>
+          <p><strong>Tools:</strong> HTML and CSS.</p>
+          <p><strong>Advantage:</strong> A simple, direct experience
+          for customers who already know what they need.</p>
+          <p><strong>Result:</strong> Customers compare available
+          product information with their everyday requirements.</p>
         </article>
+
         <article class="mini-card">
-          <span class="tag">Path B · Guided checklist</span>
-          <h3>Choose everyday essentials</h3>
-          <p>The customer selects items they usually carry, such as a laptop, notebooks, charger, and water bottle, and selects a laptop size if needed. The page displays a summary to compare with confirmed product specifications.</p>
-          <p><strong>Tools:</strong> HTML form controls, CSS, and JavaScript. localStorage may remember only these non-sensitive selections.</p>
-          <p><strong>Result:</strong> The customer sees a personal checklist summary. It is not a fit guarantee.</p>
+          <span class="tag">Path B</span>
+          <h3>Use the guided checklist</h3>
+          <p>Home → Essentials Checklist → Select items →
+          View summary → Compare product details.</p>
+          <p><strong>Tools:</strong> HTML, CSS, JavaScript, and localStorage.</p>
+          <p><strong>Advantage:</strong> Helps customers organize
+          their needs before reviewing product specifications.</p>
+          <p><strong>Result:</strong> A personalized checklist summary,
+          not a guarantee that every item will fit.</p>
         </article>
       </div>
-      <p><strong>Shared outcome:</strong> Both paths help the customer decide what information to check before choosing a backpack.</p>
+
+      <p><strong>Scope:</strong> One proposed backpack, one product
+      information page, and one checklist. Real accounts, payment,
+      shipping, and ordering are outside the project scope.</p>
     </section>
 
     <section>
-      <h2>03 / Planned user stories</h2>
+      <h2>03 / User stories and acceptance checks</h2>
+
       <ol>
-        <li><strong>Find product specifications.</strong> As a college student, I want to find capacity, dimensions, laptop compatibility, and pocket information in one place, so I can compare the backpack with what I carry. <strong>Expected result:</strong> Details are easy to locate; unknown details say “Not yet confirmed” instead of being guessed.</li>
-        <li><strong>Use the essentials checklist.</strong> As a student, I want to select the items I carry, so I can see a summary of my daily needs. <strong>Expected result:</strong> The page displays selected items and reminds me to compare them with verified product specifications.</li>
-        <li><strong>Keep or clear checklist selections.</strong> As a returning visitor, I want non-sensitive selections to remain after a refresh and to be clearable. <strong>Expected result:</strong> JavaScript stores only item selections and laptop-size choice in browser localStorage under <code>campusLoopChecklist</code>, restores them after reload, and provides a reset control. No name, email, address, payment, or account information is stored.</li>
-        <li><strong>Use the site on a phone and with a keyboard.</strong> As a student using different devices or input methods, I want readable pages, labeled controls, and visible keyboard focus. <strong>Expected result:</strong> Navigation and checklist controls work with a keyboard and the page fits a narrow phone screen without horizontal scrolling.</li>
-        <li><strong>Make an informed decision.</strong> As a student, I want to distinguish verified product facts from information that is not confirmed. <strong>Expected result:</strong> Product facts are traceable to reliable sources; there are no invented reviews, discounts, urgency messages, or unsupported performance claims.</li>
+        <li>
+          <strong>Find product specifications.</strong>
+          <p>As a student, I want to find backpack specifications
+          so I can determine whether the product meets my needs.</p>
+          <p><strong>Steps:</strong> Open Product Details and locate
+          capacity, dimensions, laptop compatibility, and storage.</p>
+          <p><strong>Expected result:</strong> All four information
+          categories are visible. Unknown values are labeled
+          "Not yet confirmed."</p>
+        </li>
+
+        <li>
+          <strong>Use the essentials checklist.</strong>
+          <p>As a student, I want to select my everyday items
+          so I can organize my backpack requirements.</p>
+          <p><strong>Steps:</strong> Select a laptop, notebooks,
+          charger, and water bottle. Choose a laptop size if needed.</p>
+          <p><strong>Expected result:</strong> The summary accurately
+          displays the selected items and laptop size.</p>
+        </li>
+
+        <li>
+          <strong>Recover or reset selections.</strong>
+          <p>As a returning visitor, I want my checklist selections
+          to remain available after refreshing the page.</p>
+          <p><strong>Steps:</strong> Select items, reload the page,
+          compare the restored selections, and press Reset.</p>
+          <p><strong>Expected result:</strong> Selections remain
+          after reload and are cleared when Reset is selected.</p>
+        </li>
+
+        <li>
+          <strong>Use the website on different devices.</strong>
+          <p>As a student, I want an accessible website that works
+          on a phone and with a keyboard.</p>
+          <p><strong>Steps:</strong> Open the site at a narrow phone
+          width and navigate using keyboard controls.</p>
+          <p><strong>Expected result:</strong> Content remains readable,
+          focus is visible, and controls are usable without unintended
+          horizontal page scrolling.</p>
+        </li>
+
+        <li>
+          <strong>Make an informed decision.</strong>
+          <p>As a customer, I want to distinguish verified facts
+          from unconfirmed information.</p>
+          <p><strong>Steps:</strong> Review the product information
+          and compare supported claims with the original sources.</p>
+          <p><strong>Expected result:</strong> Published facts are
+          traceable to reliable evidence, and unknown specifications
+          are clearly labeled.</p>
+        </li>
       </ol>
     </section>
 
     <section>
-      <h2>04 / Brand and honest persuasion</h2>
-      <p>Our proposed brand direction is a practical campus backpack with a clean, simple presentation. The website should make useful information easy to scan and should not pressure customers to buy.</p>
+      <h2>04 / Brand and responsive styling</h2>
+
+      <p><strong>Brand:</strong> CAMPUS LOOP.</p>
+      <p><strong>Message:</strong> Carry your day. Keep it simple.</p>
+      <p><strong>Character:</strong> Friendly, practical,
+      approachable, and student-focused.</p>
+
+      <p>We will retain the existing visual identity to create
+      a consistent, recognizable website.</p>
+
+      <div class="two-col">
+        <article class="mini-card">
+          <h3>Desktop</h3>
+          <ul>
+            <li>Horizontal navigation.</li>
+            <li>Two-column product layout.</li>
+            <li>Product imagery beside specifications.</li>
+            <li>Readable typography and consistent spacing.</li>
+          </ul>
+        </article>
+
+        <article class="mini-card">
+          <h3>Mobile</h3>
+          <ul>
+            <li>Flexible, wrapping navigation.</li>
+            <li>Single-column layout.</li>
+            <li>Responsive images.</li>
+            <li>Easy-to-tap buttons and labeled controls.</li>
+          </ul>
+        </article>
+      </div>
+
+      <h3>Visual choices</h3>
       <ul>
-        <li>Use a simple layout, readable text, clear navigation, and easy-to-compare product details.</li>
-        <li>Show capacity, dimensions, laptop compatibility, materials, and storage only when verified for the proposed product.</li>
-        <li>Label missing or unconfirmed information honestly.</li>
-        <li>Do not use fake reviews, invented discounts, false urgency, or unsupported claims such as “waterproof.”</li>
+        <li>Dark green: #17231F.</li>
+        <li>Light green accent: #B9D36A.</li>
+        <li>Soft green: #EAF0DF.</li>
+        <li>Cream background: #F6F6F1.</li>
+        <li>White information cards: #FFFFFF.</li>
       </ul>
+
+      <p><strong>CSS tools:</strong> Existing style.css, CSS Grid,
+      Flexbox, responsive images, and the existing 720-pixel breakpoint.</p>
+
+      <p><strong>Honest persuasion:</strong> Use clear product
+      information rather than fake reviews, invented discounts,
+      false urgency, or unsupported performance claims.
+      Affordability remains a proposed brand goal.</p>
     </section>
 
     <section>
-      <h2>05 / Team responsibilities</h2>
-      <p>Our group has two members. Each task has one owner and the other member as reviewer. These are planned responsibilities; both members should review the work before it is treated as complete.</p>
+      <h2>05 / HTML structure and navigation</h2>
+
+      <p>The website will use semantic HTML, descriptive links,
+      consistent navigation, clear headings, and labeled controls.</p>
+
       <div class="table-wrap">
         <table>
-          <thead><tr><th>Task</th><th>Owner</th><th>Reviewer</th></tr></thead>
+          <thead>
+            <tr>
+              <th>Page</th>
+              <th>Purpose</th>
+              <th>Status</th>
+            </tr>
+          </thead>
           <tbody>
-            <tr><td>Customer flow and page design plan</td><td>Muniba Sarwar</td><td>Ghazia Javed</td></tr>
-            <tr><td>Checklist behavior and localStorage plan</td><td>Muniba Sarwar</td><td>Ghazia Javed</td></tr>
-            <tr><td>Keyboard, phone, and privacy test plan</td><td>Muniba Sarwar</td><td>Ghazia Javed</td></tr>
-            <tr><td>HTML page structure and navigation plan</td><td>Ghazia Javed</td><td>Muniba Sarwar</td></tr>
-            <tr><td>Responsive styling plan</td><td>Ghazia Javed</td><td>Muniba Sarwar</td></tr>
-            <tr><td>Product content and source verification plan</td><td>Ghazia Javed</td><td>Muniba Sarwar</td></tr>
+            <tr>
+              <td>index.html</td>
+              <td>Brand introduction and customer task options.</td>
+              <td>Existing</td>
+            </tr>
+            <tr>
+              <td>product.html</td>
+              <td>Product information and specifications.</td>
+              <td>Planned</td>
+            </tr>
+            <tr>
+              <td>checklist.html</td>
+              <td>Interactive checklist and customer summary.</td>
+              <td>Planned</td>
+            </tr>
+            <tr>
+              <td>research.html</td>
+              <td>Competitor research and supporting sources.</td>
+              <td>Existing</td>
+            </tr>
+            <tr>
+              <td>plan.html</td>
+              <td>Project plan and team contributions.</td>
+              <td>Existing</td>
+            </tr>
           </tbody>
         </table>
       </div>
-      <p><strong>Muniba Sarwar</strong> · GitHub: <a href="https://github.com/mfnu906-ship-it">mfnu906-ship-it</a><br>
-      Planning contribution: customer flow, two task paths, user stories, checklist behavior, and accessibility/privacy testing plan.</p>
-      <p><strong>Ghazia Javed</strong> · GitHub: <a href="https://github.com/grrvbwpv6g-create">grrvbwpv6g-create</a><br>
-      Planning contribution to complete: HTML structure/navigation, responsive styling, and product content/source verification.</p>
-      <p class="status-note"><strong>Next step for Ghazia:</strong> Complete her three assigned planning areas above and review Muniba's sections. The team should confirm the final division together.</p>
+
+      <p>The existing GitHub Pages website will be extended
+      during the Build stage. Links to the planned pages will
+      be added when those pages exist.</p>
     </section>
 
     <section>
-      <h2>06 / Outside-classmate task explanation</h2>
-      <p>We will ask a classmate who is not one of the two group members to explain the customer task in their own words and try it without coaching. We will ask them to find the product details and explain how they would decide whether the backpack meets their needs.</p>
-      <p>After the test, record the date, what the classmate understood, where they hesitated, whether they completed the task, and one change made because of the feedback.</p>
-      <p class="status-note"><strong>Not completed yet:</strong> No outside-classmate test result is being claimed. Add the actual date and observations only after the test happens. If we cannot arrange a peer, contact Professor Williams for guidance.</p>
+      <h2>06 / Product information and source verification</h2>
+
+      <p>Our shared research compares three official manufacturer
+      product pages to support our product-information design.</p>
+
+      <div class="research-card">
+        <h3>JanSport Campus Pack</h3>
+        <p>Manufacturer-listed specifications include 32 L capacity,
+        a padded 16-inch laptop sleeve, and two large compartments.</p>
+        <p><a href="https://www.jansport.com/en-us/products/campus-pack">
+        Official JanSport source</a></p>
+        <p><strong>Design decision:</strong> Make laptop compatibility
+        and storage details easy to locate.</p>
+      </div>
+
+      <div class="research-card">
+        <h3>Herschel Classic Backpack XL</h3>
+        <p>Manufacturer-listed specifications include 30 L capacity,
+        a sleeve for a 15- or 16-inch laptop, and a bottle pocket.</p>
+        <p><a href="https://herschel.com/products/classic-backpack-xl">
+        Official Herschel source</a></p>
+        <p><strong>Design decision:</strong> Combine a simple layout
+        with clear product specifications.</p>
+      </div>
+
+      <div class="research-card">
+        <h3>Fjällräven Classic Kånken</h3>
+        <p>Manufacturer-listed specifications include 16 L capacity,
+        300 g weight, Vinylon F fabric, and multiple storage pockets.</p>
+        <p><a href="https://www.fjallraven.com/us/en-us/bags-gear/kanken/kanken-bags/kanken/">
+        Official Fjällräven source</a></p>
+        <p><strong>Design decision:</strong> Clearly explain
+        capacity, materials, weight, and storage features.</p>
+      </div>
+
+      <h3>Planned CAMPUS LOOP information</h3>
+      <ul>
+        <li>Capacity and dimensions.</li>
+        <li>Laptop compatibility and sleeve dimensions.</li>
+        <li>Compartments and pockets.</li>
+        <li>Materials and weight.</li>
+        <li>Everyday campus use.</li>
+      </ul>
+
+      <p class="status-note">
+        These competitor specifications do not establish CAMPUS LOOP
+        product specifications. Our proposed product requires its own
+        supporting evidence. Unconfirmed values will be labeled
+        "Not yet confirmed."
+      </p>
     </section>
 
     <section>
-      <h2>07 / Testing, privacy, and measurement</h2>
+      <h2>07 / JavaScript, localStorage, and privacy</h2>
+
+      <p>JavaScript will generate a checklist summary from customer
+      selections. The browser will store non-sensitive selections
+      under the localStorage key <code>campusLoopChecklist</code>.</p>
+
+      <ul>
+        <li>Store selected everyday items and laptop-size choice.</li>
+        <li>Restore selections and the summary after reloading.</li>
+        <li>Provide a Reset button to clear saved selections.</li>
+        <li>Do not request or store names, emails, addresses,
+        payment details, account information, or location.</li>
+      </ul>
+
+      <p>Browser storage remains on the device and may be visible
+      to another person using the same browser. The checklist will
+      not submit orders or guarantee product compatibility.</p>
+    </section>
+
+    <section>
+      <h2>08 / Team responsibilities and contributions</h2>
+
+      <p>Each task has an owner and a different reviewer.
+      The proposed Build responsibilities require final team agreement.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Task</th>
+              <th>Owner</th>
+              <th>Reviewer</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Customer experience and visual design</td>
+              <td>Muniba</td>
+              <td>Ghazia</td>
+            </tr>
+            <tr>
+              <td>Customer paths and user stories</td>
+              <td>Muniba</td>
+              <td>Ghazia</td>
+            </tr>
+            <tr>
+              <td>JavaScript and localStorage</td>
+              <td>Muniba</td>
+              <td>Ghazia</td>
+            </tr>
+            <tr>
+              <td>HTML structure and navigation</td>
+              <td>Ghazia</td>
+              <td>Muniba</td>
+            </tr>
+            <tr>
+              <td>Responsive CSS styling</td>
+              <td>Ghazia</td>
+              <td>Muniba</td>
+            </tr>
+            <tr>
+              <td>Product content and source verification</td>
+              <td>Ghazia</td>
+              <td>Muniba</td>
+            </tr>
+            <tr>
+              <td>Navigation, keyboard, and responsive testing</td>
+              <td>Ghazia</td>
+              <td>Muniba</td>
+            </tr>
+            <tr>
+              <td>Checklist, storage, and privacy testing</td>
+              <td>Muniba</td>
+              <td>Ghazia</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Muniba Sarwar</h3>
+      <p>GitHub: <a href="https://github.com/mfnu906-ship-it">mfnu906-ship-it</a></p>
+      <p>Contribution: Customer experience, two task paths,
+      five user stories, JavaScript and localStorage planning,
+      accessibility and privacy checks, measurement, and AI assistance.</p>
+
+      <h3>Ghazia Javed</h3>
+      <p>GitHub: <a href="https://github.com/grrvbwpv6g-create">grrvbwpv6g-create</a></p>
+      <p>Contribution: HTML structure, website navigation,
+      responsive styling, product information and source review,
+      additional acceptance steps, and review of Muniba's sections.</p>
+
+      <p>
+        <a href="https://github.com/mfnu906-ship-it/is117-group-business/blob/main/muniba-member-1-contribution.md">
+        Muniba's research contribution</a> |
+        <a href="https://github.com/mfnu906-ship-it/is117-group-business/blob/main/ghazia-member-2-contribution.md">
+        Ghazia's research contribution</a>
+      </p>
+    </section>
+
+    <section>
+      <h2>09 / Testing and measurement plan</h2>
+
       <h3>Keyboard check</h3>
       <ul>
-        <li>Use Tab and Shift+Tab to move through links and controls in a logical order.</li>
-        <li>Confirm the current control has a visible focus indicator.</li>
-        <li>Use Enter and Space where appropriate to activate links and controls.</li>
-        <li>Check that no keyboard trap prevents a user from leaving a control.</li>
+        <li>Use Tab and Shift+Tab to navigate links and controls.</li>
+        <li>Confirm visible keyboard focus and logical navigation order.</li>
+        <li>Use Enter and Space where appropriate.</li>
+        <li>Confirm that there are no keyboard traps.</li>
       </ul>
-      <h3>Phone check</h3>
+
+      <h3>Phone and desktop check</h3>
       <ul>
-        <li>Test at a narrow phone viewport, approximately 375 pixels wide.</li>
-        <li>Confirm navigation, text, cards, and checklist controls fit the screen.</li>
-        <li>Check for unintended horizontal scrolling and make controls easy to tap.</li>
+        <li>Test at approximately 375 and 1280 pixels wide.</li>
+        <li>Confirm readable text and accessible navigation.</li>
+        <li>Check responsive images and easy-to-tap controls.</li>
+        <li>Check for unintended horizontal page scrolling.</li>
       </ul>
-      <h3>Privacy</h3>
-      <p>The checklist should not request or store personal information. If localStorage is implemented, it will contain only selected everyday items and laptop-size choice. A reset control will clear the saved checklist. Browser storage stays on the device and may be visible to someone else using the same browser. The project will not collect account, contact, location, or payment information.</p>
-      <h3>One metric</h3>
-      <p><strong>Task completion rate:</strong> the number of testers who can find the required product details and explain their decision without help, divided by the total number of testers who attempt the task. Record results with a tally sheet or spreadsheet. Report actual numbers only after testing.</p>
+
+      <h3>Privacy check</h3>
+      <p>Inspect localStorage to confirm that it contains only
+      checklist selections and laptop-size choice. Confirm that
+      Reset removes the saved data.</p>
+
+      <h3>Measurement</h3>
+      <p><strong>Metric:</strong> Task completion rate.</p>
+      <p><strong>Calculation:</strong> Successful independent task
+      completions divided by total attempts, multiplied by 100.</p>
+      <p><strong>Tool:</strong> Excel or Google Sheets.</p>
+      <p>Testing and measurement are planned. No completed
+      usability tests or measurement results are claimed.</p>
     </section>
 
     <section>
-      <h2>08 / How we will use AI</h2>
-      <p>We may ask AI to review one planning decision at a time, such as whether the checklist is understandable or whether the test plan covers keyboard use. We will compare suggestions with our research, assignment instructions, and project needs before accepting them. We will revise or reject suggestions that invent specifications, prices, customer feedback, or test results. AI assistance is not a substitute for classmate feedback or our own verification.</p>
-    </section>
+      <h2>10 / Peer feedback and decisions</h2>
 
-    <section>
-      <h2>09 / Next steps</h2>
+      <p>Ghazia reviewed Muniba's original planning sections
+      with AI assistance and approved retaining the two customer
+      paths and existing project direction.</p>
+
+      <ul>
+        <li><strong>Accept:</strong> Separate product and checklist
+        pages to keep the customer experience focused.</li>
+        <li><strong>Accept:</strong> Retain the existing brand
+        identity and responsive styling.</li>
+        <li><strong>Accept:</strong> Add explicit user-story steps
+        to make later testing easier.</li>
+        <li><strong>Investigate:</strong> Confirm CAMPUS LOOP
+        specifications before publishing product claims.</li>
+        <li><strong>Defer:</strong> Real ordering, accounts, and
+        payments because they exceed the project scope.</li>
+      </ul>
+
+      <h3>Muniba's review of Pull Request #4</h3>
+
+      <p>Muniba reviewed Ghazia's contribution on December 7, 2026.
+      She approved the direction of the new planning sections
+      but requested removal of repeated content.</p>
+
+      <p><strong>Decision:</strong> Accept the feedback because
+      a consolidated page is easier to read and review.</p>
+
+      <p><strong>Change:</strong> Related information has been
+      combined into one organized version of the Plan page,
+      with one customer section, five user stories, one team
+      responsibilities section, one testing plan, one AI
+      disclosure, and one footer.</p>
+
+      <p><strong>Reviewer retry:</strong> Muniba has been asked
+      to review the updated version. Confirmation remains pending.</p>
+
+      <p>
+        <a href="https://github.com/mfnu906-ship-it/is117-group-business/pull/4">
+        Pull Request #4</a> |
+        <a href="https://github.com/mfnu906-ship-it/is117-group-business/issues/3">
+        Peer-review Issue #3</a>
+      </p>
+
+      <h3>Outside-classmate feedback</h3>
+
+      <p>We will ask a classmate who is not part of our group
+      to read the plan and explain the customer task without coaching.</p>
+
       <ol>
-        <li>Ghazia completes her assigned planning sections and reviews Muniba's sections.</li>
-        <li>Both members agree on the final task division and plan.</li>
-        <li>Ask an outside classmate to explain and try the customer task; record actual feedback.</li>
-        <li>Confirm CAMPUS LOOP product specifications before publishing product-specific claims.</li>
-        <li>Build the planned features, then complete and record keyboard, phone, privacy, and task-completion checks.</li>
+        <li>Who is the intended customer?</li>
+        <li>What is the customer trying to accomplish?</li>
+        <li>How would the customer use each planned path?</li>
+        <li>What result should the customer see?</li>
+        <li>Is anything unclear or missing?</li>
+      </ol>
+
+      <p class="status-note">
+        <strong>Pending:</strong> Outside-classmate feedback has not
+        yet been received. Actual responses, decisions, revisions,
+        and reviewer confirmation will be recorded in Issue #3.
+        If a reviewer is unavailable, we will document the request
+        and contact Professor Williams.
+      </p>
+    </section>
+
+    <section>
+      <h2>11 / AI assistance</h2>
+
+      <p>ChatGPT assisted with reviewing research, organizing
+      the project plan, suggesting layouts, and preparing HTML.</p>
+
+      <p>Ghazia reviewed and approved the HTML structure,
+      responsive styling, and product-information decisions
+      individually before requesting code. AI also assisted
+      with consolidating the plan following Muniba's feedback.</p>
+
+      <p>Suggestions were evaluated against the existing research
+      and assignment requirements. The team makes the final
+      decisions. AI does not replace actual classmate feedback,
+      product verification, or usability testing.</p>
+    </section>
+
+    <section>
+      <h2>12 / Next steps</h2>
+
+      <ol>
+        <li>Obtain Muniba's confirmation of the consolidated plan.</li>
+        <li>Confirm final team responsibilities.</li>
+        <li>Obtain and document outside-classmate feedback.</li>
+        <li>Address feedback and request reviewer verification.</li>
+        <li>Publish and submit the shared Plan page.</li>
+        <li>Implement and test the features during the Build stage.</li>
       </ol>
     </section>
   </main>
-  <footer><span>CAMPUS LOOP · IS117 Group Business Research</span><span><a href="index.html">Back to home</a> · <a href="research.html">Research</a></span></footer>
+
+  <footer>
+    <span>CAMPUS LOOP · IS117 Group Business Project</span>
+    <span>
+      <a href="index.html">Back to home</a> ·
+      <a href="research.html">Research</a>
+    </span>
+  </footer>
 </body>
 </html>
