@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CAMPUS LOOP Review 3 Build A/B comparison and testing results.">
+  <title>Build A/B | CAMPUS LOOP</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="build.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="CAMPUS LOOP home">
+      CAMPUS<span>LOOP</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="research.html">Research</a>
+      <a href="plan.html">Plan</a>
+      <a href="build.html" aria-current="page">Build A/B</a>
+    </nav>
+  </header>
+
+  <main class="article">
+
+    <p class="eyebrow">IS117 · GROUP BUSINESS · REVIEW 3</p>
+    <h1>Build and Compare.</h1>
+
+    <p>Ghazia Javed and Muniba Sarwar | IS117-007 | Fall 2026</p>
+    <p>December 8, 2026</p>
+
+    <p class="lede">
+      We developed two versions of the same customer experience
+      to help college students evaluate whether a proposed
+      CAMPUS LOOP backpack could meet their everyday needs.
+    </p>
+
+    <p class="status-note">
+      <strong>Status:</strong> Both builds are implemented and
+      published. Team testing has been performed.
+      Independent outside-classmate testing and final team
+      approval are pending.
+    </p>
+
+    <section>
+      <h2>01 / Live Build Versions</h2>
+
+      <div class="two-col">
+        <article class="mini-card">
+          <span class="tag">Build A</span>
+          <h3>Product Details</h3>
+          <p>
+            A direct experience that allows customers to
+            review backpack specifications and identify
+            information that still needs confirmation.
+          </p>
+          <a class="button" href="build-a.html">Open Build A</a>
+        </article>
+
+        <article class="mini-card">
+          <span class="tag">Build B</span>
+          <h3>Guided Checklist</h3>
+          <p>
+            An interactive experience that allows customers
+            to select their everyday essentials, save their
+            choices, and review a personalized summary.
+          </p>
+          <a class="button" href="build-b.html">Open Build B</a>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>02 / Customer Task</h2>
+
+      <p>
+        <strong>Target customer:</strong> A college commuter
+        who carries a laptop, notebooks, a charger, and
+        a water bottle.
+      </p>
+
+      <p>
+        <strong>Task:</strong> Determine whether the proposed
+        CAMPUS LOOP backpack could meet everyday campus needs.
+      </p>
+
+      <p>
+        <strong>Expected result:</strong> Customers can identify
+        relevant product information, organize their requirements,
+        and recognize which specifications remain unconfirmed.
+      </p>
+
+      <p>
+        Both versions are classroom demonstrations.
+        Neither version guarantees product compatibility
+        or allows real purchases.
+      </p>
+    </section>
+
+    <section>
+      <h2>03 / Implementation and Setup</h2>
+
+      <ul>
+        <li>HTML for page structure and navigation.</li>
+        <li>CSS for shared styling and responsive layouts.</li>
+        <li>JavaScript for checklist interaction.</li>
+        <li>localStorage for saving and recovering demo selections.</li>
+        <li>GitHub Pages for website deployment.</li>
+      </ul>
+
+      <p>
+        Both versions reuse the existing style.css file
+        and the shared build.css stylesheet.
+      </p>
+
+      <p>
+        Build B uses the localStorage key
+        <code>campusLoopChecklist</code> to save selected
+        items and laptop size.
+      </p>
+
+      <h3>Repository and setup</h3>
+
+      <p>
+        <a href="https://github.com/mfnu906-ship-it/is117-group-business">
+          View the GitHub repository
+        </a>
+      </p>
+
+      <p>
+        Download or clone the repository and open
+        build-a.html or build-b.html in a browser.
+        No package installation or API key is required.
+        Use the published website to test browser storage.
+      </p>
+
+      <p>
+        GitHub Pages publishes the website from the
+        main branch and repository root.
+      </p>
+    </section>
+
+    <section>
+      <h2>04 / Team Contributions</h2>
+
+      <h3>Muniba Sarwar</h3>
+
+      <p>
+        GitHub:
+        <a href="https://github.com/mfnu906-ship-it">
+          mfnu906-ship-it
+        </a>
+      </p>
+
+      <ul>
+        <li>Implemented both customer task versions.</li>
+        <li>Created build-a.html and build-b.html.</li>
+        <li>Created build.css and build.js.</li>
+        <li>Implemented checklist selection and summary.</li>
+        <li>Implemented localStorage recovery and Reset.</li>
+        <li>Tested checklist functionality and mobile layout.</li>
+      </ul>
+
+      <h3>Ghazia Javed</h3>
+
+      <p>
+        GitHub:
+        <a href="https://github.com/grrvbwpv6g-create">
+          grrvbwpv6g-create
+        </a>
+      </p>
+
+      <ul>
+        <li>Reviewed HTML structure and website navigation.</li>
+        <li>Reviewed responsive CSS and mobile layouts.</li>
+        <li>Reviewed product information and research sources.</li>
+        <li>Performed keyboard accessibility testing.</li>
+        <li>Tested navigation between both live versions.</li>
+        <li>Added the Build A/B link to the homepage.</li>
+        <li>Created the shared Build A/B comparison page.</li>
+        <li>Documented testing results and version comparison.</li>
+      </ul>
+
+      <p>
+        Each teammate contributes to the project and
+        reviews the other teammate's work.
+      </p>
+    </section>
+
+    <section>
+      <h2>05 / Testing and Check Results</h2>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Test</th>
+              <th>Tester</th>
+              <th>Result</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Build A and B page loading</td>
+              <td>Muniba</td>
+              <td>Passed</td>
+            </tr>
+
+            <tr>
+              <td>Product detail categories visible</td>
+              <td>Muniba</td>
+              <td>Passed</td>
+            </tr>
+
+            <tr>
+              <td>Unconfirmed specifications labeled</td>
+              <td>Both</td>
+              <td>Passed</td>
+            </tr>
+
+            <tr>
+              <td>Checklist selection and summary</td>
+              <td>Muniba</td>
+              <td>Passed, as reported by Muniba</td>
+            </tr>
+
+            <tr>
+              <td>Saved checklist recovery after refreshing</td>
+              <td>Muniba</td>
+              <td>Passed</td>
+            </tr>
+
+            <tr>
+              <td>Reset clears checklist selections</td>
+              <td>Muniba</td>
+              <td>Passed</td>
+            </tr>
+
+            <tr>
+              <td>HTML structure review</td>
+              <td>Ghazia with AI assistance</td>
+              <td>Passed code review</td>
+            </tr>
+
+            <tr>
+              <td>Navigation between Build A and Build B</td>
+              <td>Ghazia</td>
+              <td>Passed</td>
+            </tr>
+
+            <tr>
+              <td>Keyboard navigation and visible focus</td>
+              <td>Ghazia</td>
+              <td>Passed</td>
+            </tr>
+
+            <tr>
+              <td>Mobile readability and responsive layout</td>
+              <td>Both</td>
+              <td>Passed</td>
+            </tr>
+
+            <tr>
+              <td>Product content and source review</td>
+              <td>Ghazia</td>
+              <td>Unknown specifications clearly identified</td>
+            </tr>
+
+            <tr>
+              <td>Independent outside-classmate testing</td>
+              <td>Outside reviewer</td>
+              <td>Pending</td>
+            </tr>
+
+            <tr>
+              <td>Final comparison page and navigation</td>
+              <td>Both</td>
+              <td>Final verification pending</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Keyboard testing</h3>
+
+      <p>
+        Ghazia used Tab, Shift + Tab, Enter, and Space
+        to check navigation links and interactive controls.
+        Both versions were usable through keyboard navigation.
+      </p>
+
+      <h3>Mobile testing</h3>
+
+      <p>
+        Ghazia opened both versions on a mobile phone
+        and checked readability, navigation, layout,
+        horizontal scrolling, buttons, and checkboxes.
+      </p>
+
+      <h3>Product information and sources</h3>
+
+      <p>
+        Product information categories were informed
+        by the competitor research completed during
+        earlier project checkpoints.
+      </p>
+
+      <ul>
+        <li>
+          <a href="https://www.jansport.com/en-us/products/campus-pack">
+            JanSport Campus Pack
+          </a>
+        </li>
+
+        <li>
+          <a href="https://herschel.com/products/classic-backpack-xl">
+            Herschel Classic Backpack XL
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.fjallraven.com/us/en-us/bags-gear/kanken/kanken-bags/kanken/">
+            Fjallraven Kanken
+          </a>
+        </li>
+      </ul>
+
+      <p>
+        Competitor specifications are not presented as
+        CAMPUS LOOP specifications. Unconfirmed product
+        information remains clearly labeled.
+      </p>
+    </section>
+
+    <section>
+      <h2>06 / Build A and Build B Comparison</h2>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Criteria</th>
+              <th>Build A</th>
+              <th>Build B</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Customer experience</td>
+              <td>Direct product information</td>
+              <td>Guided interactive experience</td>
+            </tr>
+
+            <tr>
+              <td>Personalization</td>
+              <td>None</td>
+              <td>Personalized checklist</td>
+            </tr>
+
+            <tr>
+              <td>Saved choices</td>
+              <td>Not required</td>
+              <td>Browser localStorage</td>
+            </tr>
+
+            <tr>
+              <td>Complexity</td>
+              <td>Lower</td>
+              <td>Higher</td>
+            </tr>
+
+            <tr>
+              <td>Product accuracy</td>
+              <td>Unknown specifications labeled</td>
+              <td>No unsupported fit guarantee</td>
+            </tr>
+
+            <tr>
+              <td>Main advantage</td>
+              <td>Quick access to information</td>
+              <td>Helps customers organize their needs</td>
+            </tr>
+
+            <tr>
+              <td>Main limitation</td>
+              <td>Limited interaction</td>
+              <td>Requires more customer steps</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>07 / Independent Classmate Feedback</h2>
+
+      <p class="status-note">
+        <strong>Status:</strong> Independent outside-classmate
+        testing is pending. No independent feedback or task
+        completion results are claimed yet.
+      </p>
+
+      <p>
+        An outside classmate will receive both live versions
+        and complete the same customer task without coaching.
+      </p>
+
+      <p>
+        Task: You are a college student who carries a laptop,
+        notebooks, a charger, and a water bottle. Use each
+        version to determine whether the proposed backpack
+        could meet your everyday needs.
+      </p>
+
+      <p>After testing, the reviewer will be asked:</p>
+
+      <ol>
+        <li>Were you able to complete the task in both versions?</li>
+        <li>What was clear or confusing in each version?</li>
+        <li>Which version did you prefer and why?</li>
+        <li>What improvement would you recommend?</li>
+      </ol>
+
+      <p>
+        Actual feedback, task completion results, team decisions,
+        changes, and reviewer confirmation will be recorded in
+        the GitHub peer-review process.
+      </p>
+
+      <p>
+        <a href="https://github.com/mfnu906-ship-it/is117-group-business/issues">
+          View GitHub peer-review issues
+        </a>
+      </p>
+    </section>
+
+    <section>
+      <h2>08 / Preliminary Launch Recommendation</h2>
+
+      <p class="status-note">
+        <strong>Proposed choice: Build B — Guided Checklist.</strong>
+        Final selection is subject to team agreement and
+        independent classmate feedback.
+      </p>
+
+      <p>
+        Build B is our preliminary recommendation because
+        its interactive checklist helps college students
+        organize their everyday essentials and recover their
+        saved choices after refreshing the page.
+      </p>
+
+      <p>
+        Build A remains valuable because it provides quick
+        access to product information. We recommend retaining
+        it as a supporting product details page.
+      </p>
+
+      <p>
+        Before an actual commercial launch, CAMPUS LOOP
+        would need verified product specifications and
+        additional customer testing.
+      </p>
+    </section>
+
+    <section>
+      <h2>09 / Feedback and Improvement Decisions</h2>
+
+      <ul>
+        <li>
+          <strong>Implement:</strong> Add a shared Build A/B
+          comparison page so both customer paths and testing
+          evidence are easy to locate.
+        </li>
+
+        <li>
+          <strong>Implement:</strong> Add Build A/B to the
+          homepage navigation.
+        </li>
+
+        <li>
+          <strong>Retain:</strong> Existing shared styling
+          and demo labels because they support consistency
+          and transparency.
+        </li>
+
+        <li>
+          <strong>Investigate:</strong> Independent classmate
+          feedback before confirming the final version choice.
+        </li>
+
+        <li>
+          <strong>Defer:</strong> Real purchases and confirmed
+          product specifications until appropriate evidence
+          and resources are available.
+        </li>
+      </ul>
+
+      <p>
+        Final peer-review decisions and reviewer retries
+        will be documented in GitHub issues.
+      </p>
+    </section>
+
+    <section>
+      <h2>10 / AI Assistance</h2>
+
+      <p>
+        Ghazia used ChatGPT to review the existing HTML,
+        CSS, JavaScript, and assignment requirements,
+        identify missing navigation and documentation,
+        organize testing steps, and generate the shared
+        Build A/B comparison page.
+      </p>
+
+      <p>
+        Ghazia performed browser navigation, keyboard,
+        and mobile testing to evaluate the website.
+        AI assistance was not used as a substitute
+        for independent classmate feedback.
+      </p>
+
+      <p>
+        The team is responsible for reviewing the code,
+        confirming testing results, evaluating feedback,
+        and making the final launch decision.
+      </p>
+    </section>
+
+    <section>
+      <h2>11 / Remaining Work</h2>
+
+      <ol>
+        <li>Verify the published Build A/B comparison page.</li>
+        <li>Obtain independent outside-classmate feedback.</li>
+        <li>Record actual feedback and improvement decisions.</li>
+        <li>Request teammate review and confirmation.</li>
+        <li>Confirm the final version choice.</li>
+        <li>Submit the shared Build A/B page link.</li>
+      </ol>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>CAMPUS LOOP · IS117 Group Business Project</span>
+
+    <span>
+      <a href="index.html">Home</a> ·
+      <a href="plan.html">Plan</a> ·
+      <a href="build-a.html">Build A</a> ·
+      <a href="build-b.html">Build B</a>
+    </span>
+  </footer>
+
+</body>
+</html>
