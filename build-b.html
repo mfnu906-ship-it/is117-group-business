@@ -1,31 +1,233 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Build B | CAMPUS LOOP</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="build.css"><script src="build.js" defer></script></head>
-<body><header class="site-header"><a class="brand" href="index.html">CAMPUS<span>LOOP</span></a><nav aria-label="Build navigation"><a href="build-a.html">Build A</a><a href="build-b.html" aria-current="page">Build B</a><a href="plan.html">Plan</a></nav></header>
-<main class="build-main"><p class="eyebrow">REVIEW 3 · BUILD B · DEMO</p><h1>Make your everyday checklist.</h1>
-<p class="build-intro">Imagine you are a college student deciding whether a CAMPUS LOOP backpack could carry your everyday school essentials. Select what you usually carry and review your checklist summary.</p>
-<p class="demo-label"><strong>Demo notice:</strong> Your selections are saved only in this browser for this demonstration. No account, order, or real purchase is involved.</p>
-  
-<figure style="text-align:center; background:#e8eddf; padding:24px; border-radius:18px; margin:24px 0;">
-  <svg viewBox="0 0 260 300" width="220" role="img" aria-label="Sage green CAMPUS LOOP backpack concept">
-    <path d="M95 60 Q130 0 165 60" fill="none" stroke="#405638" stroke-width="12"/>
-    <rect x="40" y="55" width="180" height="220" rx="40" fill="#88a96b"/>
-    <rect x="60" y="80" width="140" height="175" rx="25" fill="#79995e"/>
-    <rect x="65" y="165" width="130" height="85" rx="18" fill="#a8bd90"/>
-    <path d="M80 180 H180" stroke="#405638" stroke-width="4"/>
-    <rect x="95" y="110" width="70" height="30" rx="5" fill="#f6f6f1"/>
-    <text x="130" y="129" text-anchor="middle" font-size="10" font-weight="bold" fill="#405638">CAMPUS LOOP</text>
-  </svg>
-  <figcaption>
-    <strong>Carry your day. Keep it simple.</strong>
-    <br>
-    Backpack concept illustration — specifications not yet confirmed.
-  </figcaption>
-</figure>
 
-<section class="build-panel"><h2>What do you carry?</h2><form id="essentials-form"><fieldset><legend>Select your everyday essentials</legend>
-<label class="check-row"><input type="checkbox" name="item" value="Laptop"> Laptop</label><label class="check-row"><input type="checkbox" name="item" value="Notebooks"> Notebooks</label><label class="check-row"><input type="checkbox" name="item" value="Charger"> Charger</label><label class="check-row"><input type="checkbox" name="item" value="Water bottle"> Water bottle</label></fieldset>
-<label class="field-label" for="laptop-size">Laptop size (optional)</label><select id="laptop-size" name="laptopSize"><option value="">Choose a size</option><option>13-inch</option><option>14-inch</option><option>15-inch</option><option>16-inch</option><option>Not sure</option></select>
-<div class="button-row"><button class="button" type="submit">Save my checklist</button><button class="button button-secondary" type="button" id="reset-checklist">Reset</button></div><p id="save-status" class="status-message" role="status" aria-live="polite">Your checklist has not been saved yet.</p></form></section>
-<section class="build-panel"><h2>Your checklist summary</h2><ul id="checklist-summary"><li>No items selected yet.</li></ul><p class="build-note">Compare your checklist with verified product capacity, dimensions, and laptop compatibility. This checklist does not guarantee that items will fit.</p></section>
-<section class="build-panel"><h2>Compare with product details</h2><p>CAMPUS LOOP capacity, dimensions, and laptop compatibility are currently <strong>not yet confirmed</strong>. Do not assume a fit until accurate specifications are available.</p><a class="button" href="build-a.html">Try Build A — Product Details</a></section></main>
-<footer><span>CAMPUS LOOP · IS117 Review 3</span><span>Build B · Guided checklist</span></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Build B | CAMPUS LOOP</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="build.css">
+  <script src="build.js" defer></script>
+
+  <style>
+    body {
+      background: #f0f4e9;
+      color: #293d2b;
+    }
+
+    .site-header {
+      background: #e0e9d7;
+      border-bottom: 1px solid #b8c9a9;
+    }
+
+    .brand, .brand span, nav a {
+      color: #405638;
+    }
+
+    h1, h2, .eyebrow {
+      color: #405638;
+    }
+
+    .build-panel {
+      background: #e8eddf;
+      border: 1px solid #c4d2b7;
+    }
+
+    .demo-label {
+      background: #dfe8d5;
+      border-left-color: #405638;
+    }
+
+    .build-main .button {
+      background: #405638;
+      color: #ffffff;
+      border-color: #405638;
+    }
+
+    .build-main .button:hover {
+      background: #30452b;
+    }
+
+    .build-main .button-secondary {
+      background: transparent;
+      color: #405638;
+    }
+
+    .build-main .button-secondary:hover {
+      background: #d6e2cc;
+      color: #30452b;
+    }
+
+    input[type="checkbox"] {
+      accent-color: #405638;
+    }
+
+    select {
+      background: #f7faf3;
+      color: #405638;
+      border-color: #a8bd90;
+    }
+
+    footer {
+      background: #e0e9d7;
+      color: #405638;
+    }
+
+    figure svg {
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <a class="brand" href="index.html">CAMPUS<span>LOOP</span></a>
+
+  <nav aria-label="Build navigation">
+    <a href="build-a.html">Build A</a>
+    <a href="build-b.html" aria-current="page">Build B</a>
+    <a href="plan.html">Plan</a>
+  </nav>
+</header>
+
+<main class="build-main">
+
+  <p class="eyebrow">REVIEW 3 · BUILD B · DEMO</p>
+
+  <h1>Make your everyday checklist.</h1>
+
+  <p class="build-intro">
+    Imagine you are a college student deciding whether a CAMPUS LOOP backpack could carry your everyday school essentials. Select what you usually carry and review your checklist summary.
+  </p>
+
+  <p class="demo-label">
+    <strong>Demo notice:</strong> Your selections are saved only in this browser for this demonstration. No account, order, or real purchase is involved.
+  </p>
+
+  <figure style="text-align:center; background:#e8eddf; padding:24px; border-radius:18px; margin:24px 0;">
+
+    <svg viewBox="0 0 260 300" width="220" role="img" aria-label="Sage green CAMPUS LOOP backpack concept">
+
+      <path d="M95 60 Q130 0 165 60" fill="none" stroke="#405638" stroke-width="12"/>
+
+      <rect x="40" y="55" width="180" height="220" rx="40" fill="#88a96b"/>
+
+      <rect x="60" y="80" width="140" height="175" rx="25" fill="#79995e"/>
+
+      <rect x="65" y="165" width="130" height="85" rx="18" fill="#a8bd90"/>
+
+      <path d="M80 180 H180" stroke="#405638" stroke-width="4"/>
+
+      <rect x="95" y="110" width="70" height="30" rx="5" fill="#f6f6f1"/>
+
+      <text x="130" y="129" text-anchor="middle" font-size="10" font-weight="bold" fill="#405638">CAMPUS LOOP</text>
+
+    </svg>
+
+    <figcaption>
+      <strong>Carry your day. Keep it simple.</strong>
+      <br>
+      Backpack concept illustration — specifications not yet confirmed.
+    </figcaption>
+
+  </figure>
+
+  <section class="build-panel">
+
+    <h2>What do you carry?</h2>
+
+    <form id="essentials-form">
+
+      <fieldset>
+        <legend>Select your everyday essentials</legend>
+
+        <label class="check-row">
+          <input type="checkbox" name="item" value="Laptop"> Laptop
+        </label>
+
+        <label class="check-row">
+          <input type="checkbox" name="item" value="Notebooks"> Notebooks
+        </label>
+
+        <label class="check-row">
+          <input type="checkbox" name="item" value="Charger"> Charger
+        </label>
+
+        <label class="check-row">
+          <input type="checkbox" name="item" value="Water bottle"> Water bottle
+        </label>
+
+      </fieldset>
+
+      <label class="field-label" for="laptop-size">
+        Laptop size (optional)
+      </label>
+
+      <select id="laptop-size" name="laptopSize">
+        <option value="">Choose a size</option>
+        <option>13-inch</option>
+        <option>14-inch</option>
+        <option>15-inch</option>
+        <option>16-inch</option>
+        <option>Not sure</option>
+      </select>
+
+      <div class="button-row">
+
+        <button class="button" type="submit">
+          Save my checklist
+        </button>
+
+        <button class="button button-secondary" type="button" id="reset-checklist">
+          Reset
+        </button>
+
+      </div>
+
+      <p id="save-status" class="status-message" role="status" aria-live="polite">
+        Your checklist has not been saved yet.
+      </p>
+
+    </form>
+
+  </section>
+
+  <section class="build-panel">
+
+    <h2>Your checklist summary</h2>
+
+    <ul id="checklist-summary">
+      <li>No items selected yet.</li>
+    </ul>
+
+    <p class="build-note">
+      Compare your checklist with verified product capacity, dimensions, and laptop compatibility. This checklist does not guarantee that items will fit.
+    </p>
+
+  </section>
+
+  <section class="build-panel">
+
+    <h2>Compare with product details</h2>
+
+    <p>
+      CAMPUS LOOP capacity, dimensions, and laptop compatibility are currently <strong>not yet confirmed</strong>. Do not assume a fit until accurate specifications are available.
+    </p>
+
+    <a class="button" href="build-a.html">
+      Try Build A — Product Details
+    </a>
+
+  </section>
+
+</main>
+
+<footer>
+  <span>CAMPUS LOOP · IS117 Review 3</span>
+  <span>Build B · Guided checklist</span>
+</footer>
+
+</body>
+</html>
